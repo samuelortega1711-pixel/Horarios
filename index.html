@@ -205,6 +205,17 @@ function aplicarModo(){document.documentElement.dataset.modo=modo;$('modo').text
 $('modo').onclick=()=>{modo=modo=='oscuro'?'claro':'oscuro';try{localStorage.setItem('modo-verde',modo)}catch(e){}aplicarModo()};
 aplicarModo();
 limpiar();pintar();
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js')
+      .then(registration => {
+        console.log('PWA activada:', registration.scope);
+      })
+      .catch(error => {
+        console.error('Error al activar PWA:', error);
+      });
+  });
+}
 </script>
 </body>
 </html>
