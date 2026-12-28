@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Mi horario verde",
+  "short_name": "Mi horario",
+  "description": "Organiza tus materias y horarios académicos.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f9ec",
+  "theme_color": "#2c7340",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
